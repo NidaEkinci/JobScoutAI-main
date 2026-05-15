@@ -1,0 +1,11 @@
+# Python Sanal Ortamı
+venv/
+env/
+
+# Veritabanı ve Dev Veriler
+csv/
+*.csv
+*.parquet
+
+# Güvenlik ve API Anahtarları
+.env
